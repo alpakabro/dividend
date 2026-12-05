@@ -1,17 +1,17 @@
 {
  "asof": {
   "KR": "2026-12-04",
-  "US": "2026-12-03"
+  "US": "2026-12-04"
  },
- "fx": 1325.6,
- "fx_date": "2026-12-03",
+ "fx": 1316.4,
+ "fx_date": "2026-12-04",
  "fx_src": "야후 파이낸스 USD/KRW",
  "fx_url": "https://finance.yahoo.com/quote/KRW%3DX/",
  "fx_range": {
   "hi": 1554.48,
   "hiD": "6/8",
-  "lo": 1321.76,
-  "loD": "10/26"
+  "lo": 1316.39,
+  "loD": "12/4"
  },
  "kospi": 5241.55,
  "kosdaq": 711.39,
@@ -20,15 +20,15 @@
  "start_year": 2027,
  "start_month": 1,
  "counts": {
-  "kr_stk": 2771,
+  "kr_stk": 2772,
   "kr_etf": 1194,
-  "us_stk": 2133,
-  "us_etf": 1956
+  "us_stk": 2135,
+  "us_etf": 1939
  },
  "div_counts": {
   "kr": 1364,
-  "us": 1322
+  "us": 1323
  },
  "us_etf_universe": 5856,
- "updated": "2026-12-04T11:47:53Z"
+ "updated": "2026-12-05T04:29:22Z"
 }
